@@ -27390,6 +27390,10 @@ window.SERIES_DATA_MAP = {
     {
       "time": "2026-12-29",
       "value": 3.25
+    },
+    {
+      "time": "2026-12-30",
+      "value": 3.25
     }
   ],
   "bank_6m": [
@@ -105732,6 +105736,10 @@ window.SERIES_DATA_MAP = {
     {
       "time": "2026-12-29",
       "value": 3.637
+    },
+    {
+      "time": "2026-12-30",
+      "value": 3.625
     }
   ],
   "gov_3y": [
@@ -131806,6 +131814,10 @@ window.SERIES_DATA_MAP = {
     {
       "time": "2026-12-29",
       "value": 3.506
+    },
+    {
+      "time": "2026-12-30",
+      "value": 3.51
     }
   ],
   "gov_5y": [
@@ -146348,6 +146360,10 @@ window.SERIES_DATA_MAP = {
     {
       "time": "2026-12-29",
       "value": 3.592
+    },
+    {
+      "time": "2026-12-30",
+      "value": 3.572
     }
   ],
   "gov_10y": [
@@ -172470,6 +172486,10 @@ window.SERIES_DATA_MAP = {
     {
       "time": "2026-12-29",
       "value": 3.685
+    },
+    {
+      "time": "2026-12-30",
+      "value": 3.665
     }
   ]
 };
@@ -172503,31 +172523,31 @@ window.SERIES_INFO_MAP = {
     "label": "국채 1년",
     "color": "#00E676",
     "group": "국채",
-    "last": 3.637,
-    "change": -0.004999999999999893
+    "last": 3.625,
+    "change": -0.01200000000000001
   },
   "gov_3y": {
     "key": "gov_3y",
     "label": "국채 3년",
     "color": "#E040FB",
     "group": "국채",
-    "last": 3.506,
-    "change": 0.043999999999999595
+    "last": 3.51,
+    "change": 0.0040000000000000036
   },
   "gov_5y": {
     "key": "gov_5y",
     "label": "국채 5년",
     "color": "#00E5FF",
     "group": "국채",
-    "last": 3.592,
-    "change": 0.05699999999999994
+    "last": 3.572,
+    "change": -0.020000000000000018
   },
   "gov_10y": {
     "key": "gov_10y",
     "label": "국채 10년",
     "color": "#FFD600",
     "group": "국채",
-    "last": 3.685,
-    "change": 0.06199999999999983
+    "last": 3.665,
+    "change": -0.020000000000000018
   }
 };
